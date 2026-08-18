@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Vector DB (local persisted index — regenerate per PDF instead of committing it)
+pdf_Agentic_db/
+
+# OS / editor junk
+.DS_Store
+.vscode/
